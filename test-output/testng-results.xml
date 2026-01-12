@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-01T14:55:12 IST" name="Default suite" finished-at="2026-01-01T14:55:13 IST" duration-ms="300">
+    <groups>
+    </groups>
+    <test started-at="2026-01-01T14:55:12 IST" name="Default test" finished-at="2026-01-01T14:55:13 IST" duration-ms="300">
+      <class name="testng.enabled">
+        <test-method signature="FacultyBrokenlink()[pri:0, instance:testng.enabled@6a192cfe]" started-at="2026-01-01T14:55:12 IST" name="FacultyBrokenlink" finished-at="2026-01-01T14:55:13 IST" duration-ms="125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FacultyBrokenlink -->
+      </class> <!-- testng.enabled -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
